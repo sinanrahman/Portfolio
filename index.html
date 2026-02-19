@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sinan Rahman K - Full Stack Web Developer</title>
+  <meta name="description"
+    content="Portfolio of Sinan Rahman K - Full Stack Web Developer specializing in React, Node.js, MongoDB, and modern web technologies." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-name">Sinan</span>
+      <span class="logo-bracket">/&gt;</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#experience" class="nav-link">Experience</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#certifications" class="nav-link">Certifications</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <a href="mailto:sinankrahman@gmail.com" class="nav-cta">Hire Me</a>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-badge" id="heroBadge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-name" id="heroName">
+        <span class="line">Sinan</span>
+        <span class="line">Rahman K</span>
+      </h1>
+      <div class="hero-title" id="heroTitle">
+        <span class="title-text">Full Stack Web Developer</span>
+      </div>
+      <p class="hero-tagline" id="heroTagline">
+        Building responsive frontends &amp; powerful backends that quietly power everything users don't see.
+      </p>
+      <div class="hero-actions" id="heroActions">
+        <a href="#projects" class="btn-primary">
+          <span>View Projects</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
+      </div>
+      <div class="hero-stats" id="heroStats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="5">0</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="3">0</span>
+          <span class="stat-label">Months Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="10">0</span>
+          <span class="stat-label">Technologies</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual" id="heroVisual">
+      <div class="code-card">
+        <div class="code-card-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="code-filename">sinan.js</span>
+        </div>
+        <pre class="code-body"><code><span class="c-keyword">const</span> <span class="c-var">developer</span> = {
+  <span class="c-key">name</span>: <span class="c-str">"Sinan Rahman K"</span>,
+  <span class="c-key">role</span>: <span class="c-str">"Full Stack Dev"</span>,
+  <span class="c-key">stack</span>: [
+    <span class="c-str">"React"</span>, <span class="c-str">"Node.js"</span>,
+    <span class="c-str">"MongoDB"</span>, <span class="c-str">"Express"</span>
+  ],
+  <span class="c-key">passion</span>: <span class="c-str">"Building things</span>
+           <span class="c-str">that matter"</span>,
+  <span class="c-key">available</span>: <span class="c-bool">true</span>
+};</code></pre>
+      </div>
+      <div class="floating-badge fb-1">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+        </svg>
+        React.js
+      </div>
+      <div class="floating-badge fb-2">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <circle cx="12" cy="12" r="10" />
+          <path d="M12 2a10 10 0 1 0 0 20A10 10 0 0 0 12 2z" fill="none" stroke="currentColor" stroke-width="1.5" />
+          <path d="M2 12h20M12 2c-2.5 4-4 8.5-4 10s1.5 6 4 10" fill="none" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+        Node.js
+      </div>
+      <div class="floating-badge fb-3">
+        <svg viewBox="0 0 24 24" fill="currentColor">
+          <path
+            d="M13.74 4.23c-.84-1-2.64-1-3.48 0L2.44 14.05c-.84 1-.15 2.42 1.74 2.42h15.64c1.9 0 2.58-1.42 1.74-2.42z" />
+        </svg>
+        MongoDB
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section class="section about-section" id="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="avatar-container">
+            <div class="avatar-glow"></div>
+            <div class="avatar-ring"></div>
+            <div class="avatar-photo">
+              <img src="./image/profile.jpeg" alt="Sinan Rahman K" />
+            </div>
+            <div class="tech-orbit">
+              <div class="orbit-item" style="--angle:0deg">JS</div>
+              <div class="orbit-item" style="--angle:72deg">⚛</div>
+              <div class="orbit-item" style="--angle:144deg">🍃</div>
+              <div class="orbit-item" style="--angle:216deg">🟢</div>
+              <div class="orbit-item" style="--angle:288deg">📦</div>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="about-text">
+            I'm a developer who <span class="highlight">genuinely cares</span> about the final output of my work. I
+            enjoy building responsive and visually engaging frontends, experimenting with different styles in React
+            using Tailwind and various libraries.
+          </p>
+          <p class="about-text">
+            At the same time, I feel most at home working on the <span class="highlight">backend</span> — where data,
+            logic, and architecture quietly power everything users don't see. I enjoy solving problems behind the
+            scenes, especially the ones that aren't visible but make a real difference.
+          </p>
+          <p class="about-text">
+            There's nothing more rewarding than seeing someone use my project live and knowing that something I built is
+            <span class="highlight">helping them in a meaningful way</span>.
+          </p>
+          <div class="about-contacts">
+            <a href="tel:7306313116" class="contact-chip" id="phoneChip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z" />
+              </svg>
+              7306313116
+            </a>
+            <a href="mailto:sinankrahman@gmail.com" class="contact-chip" id="emailChip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+              sinankrahman@gmail.com
+            </a>
+            <a href="https://linkedin.com/in/sinan-k-rahman" target="_blank" class="contact-chip" id="linkedinChip">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/sinanrahman" target="_blank" class="contact-chip" id="githubChip">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section class="section skills-section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">My Tech Stack</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category" id="skillLang">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="16 18 22 12 16 6" />
+                <polyline points="8 6 2 12 8 18" />
+              </svg>
+            </div>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">HTML5</span>
+            <span class="skill-pill">CSS3</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>JavaScript</span>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="90"></div>
+              </div>
+              <span class="bar-pct">90%</span>
+            </div>
+            <div class="skill-bar-item">
+              <span>HTML & CSS</span>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="95"></div>
+              </div>
+              <span class="bar-pct">95%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skillFront">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="17" x2="12" y2="21" />
+              </svg>
+            </div>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">React.js</span>
+            <span class="skill-pill">Vue.js</span>
+            <span class="skill-pill">Tailwind CSS</span>
+            <span class="skill-pill">Bootstrap</span>
+            <span class="skill-pill">EJS</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>React.js</span>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="88"></div>
+              </div>
+              <span class="bar-pct">88%</span>
+            </div>
+            <div class="skill-bar-item">
+              <span>Vue.js</span>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="75"></div>
+              </div>
+              <span class="bar-pct">75%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skillBack">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3" />
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+              </svg>
+            </div>
+            <h3>Backend & DB</h3>
+          </div>
+          <div class="skill-pills">
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Express.js</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">Mongoose</span>
+            <span class="skill-pill">WebSockets</span>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <span>Node.js / Express</span>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="85"></div>
+              </div>
+              <span class="bar-pct">85%</span>
+            </div>
+            <div class="skill-bar-item">
+              <span>MongoDB</span>
+              <div class="bar-track">
+                <div class="bar-fill" data-width="82"></div>
+              </div>
+              <span class="bar-pct">82%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skillSoft">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 00-3-3.87" />
+                <path d="M16 3.13a4 4 0 010 7.75" />
+              </svg>
+            </div>
+            <h3>Soft Skills</h3>
+          </div>
+          <div class="soft-skills">
+            <div class="soft-skill-item">
+              <span class="soft-icon">🔄</span>
+              <span>Context-Switching</span>
+            </div>
+            <div class="soft-skill-item">
+              <span class="soft-icon">🎨</span>
+              <span>Creativity</span>
+            </div>
+            <div class="soft-skill-item">
+              <span class="soft-icon">🧠</span>
+              <span>Systems Thinking</span>
+            </div>
+            <div class="soft-skill-item">
+              <span class="soft-icon">🔁</span>
+              <span>Adaptability</span>
+            </div>
+            <div class="soft-skill-item">
+              <span class="soft-icon">🔍</span>
+              <span>Curiosity</span>
+            </div>
+            <div class="soft-skill-item">
+              <span class="soft-icon">👑</span>
+              <span>Leadership</span>
+            </div>
+            <div class="soft-skill-item">
+              <span class="soft-icon">✅</span>
+              <span>Accountability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE SECTION -->
+  <section class="section experience-section" id="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Experience</span>
+        <h2 class="section-title">Work History</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" id="expItem1">
+          <div class="timeline-connector">
+            <div class="timeline-dot"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="timeline-info">
+                <h3 class="job-title">Intern – Full Stack Developer</h3>
+                <span class="company-name">Fugipie Technologies</span>
+              </div>
+              <span class="job-date">Dec 2025 – Feb 2026</span>
+            </div>
+            <ul class="job-points">
+              <li>Built responsive, high-performance user interfaces using <strong>React</strong> and
+                <strong>Vue.js</strong>
+              </li>
+              <li>Managed <strong>MongoDB</strong> databases with Mongoose, designing complex schemas and optimizing
+                queries for performance</li>
+              <li>Integrated <strong>Google OAuth</strong> with React Secure Storage, ensuring user access tokens are
+                encrypted and protected from client-side theft</li>
+              <li>Collaborated on version control workflows using <strong>Git &amp; GitHub</strong>, managing branches
+                and resolving merge conflicts</li>
+              <li>Integrated <strong>Razorpay</strong> payment gateway, handling secure transaction flows and webhook
+                verification</li>
+              <li>Utilized <strong>EJS</strong> for server-side rendering to improve initial page load times and SEO
+                performance</li>
+            </ul>
+            <div class="job-tags">
+              <span class="job-tag">React</span>
+              <span class="job-tag">Vue.js</span>
+              <span class="job-tag">MongoDB</span>
+              <span class="job-tag">Google OAuth</span>
+              <span class="job-tag">Razorpay</span>
+              <span class="job-tag">EJS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="expItem2">
+          <div class="timeline-connector">
+            <div class="timeline-dot"></div>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-card-header">
+              <div class="timeline-info">
+                <h3 class="job-title">Full Stack Developer – Client Project</h3>
+                <span class="company-name">TUTORA – Educational ERP Platform</span>
+              </div>
+              <span class="job-date">Client Work</span>
+            </div>
+            <p class="job-desc">Developed a comprehensive Educational ERP Platform handling student management, course
+              scheduling, and institutional workflows.</p>
+            <div class="job-tags">
+              <span class="job-tag">React.js</span>
+              <span class="job-tag">Node.js</span>
+              <span class="job-tag">Express.js</span>
+              <span class="job-tag">MongoDB</span>
+              <span class="job-tag">Puppeteer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section class="section projects-section" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">What I've Built</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- ogDoc -->
+        <div class="project-card featured" id="proj1">
+          <div class="project-card-glow"></div>
+          <div class="project-header">
+            <div class="project-logo-img">
+              <img src="./image/ogDoc-logo.png" alt="ogDoc logo" />
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/sinanrahman/ogDoc" target="_blank" class="proj-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <span class="project-tag-featured">Featured</span>
+          <h3 class="project-title">ogDoc</h3>
+          <p class="project-subtitle">Real-Time Collaborative Document Editor</p>
+          <p class="project-desc">Architected a platform using <strong>Yjs CRDTs</strong> and WebSockets for
+            conflict-free multi-user editing with sub-100ms latency. Features grid-based drag-and-drop editor, real-time
+            video calling with WebRTC, and a secure permission system.</p>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">⚡</span>
+              <span>Sub-100ms latency</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🎥</span>
+              <span>WebRTC video calling</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🔒</span>
+              <span>Permission system</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>WebSockets</span>
+            <span>Yjs CRDTs</span>
+            <span>WebRTC</span>
+            <span>Google OAuth</span>
+          </div>
+        </div>
+
+        <!-- Skylark -->
+        <div class="project-card" id="proj2">
+          <div class="project-card-glow"></div>
+          <div class="project-header">
+            <div class="project-logo-img">
+              <img src="./image/skylark-logo.png" alt="Skylark logo" />
+            </div>
+            <div class="project-links">
+              <a href="https://skylark-frontend-eqdt.onrender.com/" target="_blank" class="proj-link" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <a href="https://github.com/sinanrahman/skylark" target="_blank" class="proj-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">SKYLARK</h3>
+          <p class="project-subtitle">Luxury Vehicle Reservation System</p>
+          <p class="project-desc">Built a responsive vehicle reservation system with real-time booking, Razorpay payment
+            integration, and a live admin dashboard using Chart.js and MongoDB Aggregations.</p>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">📊</span>
+              <span>Live Admin Dashboard</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">💳</span>
+              <span>Razorpay Payments</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>MongoDB</span>
+            <span>Razorpay</span>
+            <span>Chart.js</span>
+          </div>
+        </div>
+
+        <!-- Blogify -->
+        <div class="project-card" id="proj3">
+          <div class="project-card-glow"></div>
+          <div class="project-header">
+            <div class="project-logo-img">
+              <img src="./image/blogify-logo.png" alt="Blogify logo" />
+            </div>
+            <div class="project-links">
+              <a href="https://blogify-7mdx.vercel.app/" target="_blank" class="proj-link" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <a href="https://github.com/shamil-tp/Blogify" target="_blank" class="proj-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">BLOGIFY</h3>
+          <p class="project-subtitle">Secure Blogging Platform</p>
+          <p class="project-desc">Built following OWASP security guidelines with custom JavaScript rich-text library,
+            Helmet.js for HTTP headers, Zod validation, and protection against XSS, CSRF, and NoSQL injection.</p>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">🛡️</span>
+              <span>OWASP Security</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">📝</span>
+              <span>Custom Rich-Text Engine</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>Node.js</span>
+            <span>MongoDB</span>
+            <span>Google OAuth</span>
+            <span>Helmet.js</span>
+            <span>Zod</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS SECTION -->
+  <section class="section cert-section" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Certifications</span>
+        <h2 class="section-title">Credentials</h2>
+      </div>
+      <div class="cert-card-wrapper">
+        <div class="cert-card" id="certCard">
+          <div class="cert-shimmer"></div>
+          <div class="cert-badge">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="30" cy="30" r="28" stroke="url(#certGrad)" stroke-width="2" />
+              <circle cx="30" cy="30" r="22" stroke="url(#certGrad)" stroke-width="1" stroke-dasharray="4 2" />
+              <path d="M20 28l7 7 13-13" stroke="#a5f3b4" stroke-width="2.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <defs>
+                <linearGradient id="certGrad" x1="2" y1="2" x2="58" y2="58">
+                  <stop offset="0%" stop-color="#6366f1" />
+                  <stop offset="100%" stop-color="#06b6d4" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="cert-info">
+            <h3 class="cert-title">Full Stack Web Development</h3>
+            <span class="cert-issuer">DataTribe</span>
+            <span class="cert-date">December 2025</span>
+            <p class="cert-desc">Completed 6-month intensive full stack web development program covering modern
+              JavaScript frameworks, backend development, and database management.</p>
+            <a href="https://storage.googleapis.com/datatribe/certificate/1769619700092" class="cert-verify-btn"
+              id="certVerifyBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+              </svg>
+              Verify Certificate
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's Work Together</h2>
+        <p class="section-subtitle">Have a project in mind? I'd love to hear about it.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item" id="contactEmail">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">Email</span>
+              <a href="mailto:sinankrahman@gmail.com" class="contact-value">sinankrahman@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contactPhone">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8a19.79 19.79 0 01-3.07-8.63A2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.16 6.16l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">Phone</span>
+              <a href="tel:7306313116" class="contact-value">+91 7306313116</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contactLinkedin">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/sinan-k-rahman" target="_blank" class="contact-value">sinan-k-rahman</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contactGithub">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+              </svg>
+            </div>
+            <div>
+              <span class="contact-label">GitHub</span>
+              <a href="https://github.com/sinanrahman" target="_blank" class="contact-value">sinanrahman</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="nameInput">Your Name</label>
+            <input type="text" id="nameInput" placeholder="John Doe" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="emailInput">Your Email</label>
+            <input type="email" id="emailInput" placeholder="john@example.com" autocomplete="off" />
+          </div>
+          <div class="form-group">
+            <label for="msgInput">Message</label>
+            <textarea id="msgInput" rows="4" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit" id="submitBtn">
+            <span>Send Message</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Sinan</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-copy">© 2026 Sinan Rahman K. Crafted with ❤️ and lots of ☕</p>
+      <div class="footer-links">
+        <a href="https://linkedin.com/in/sinan-k-rahman" target="_blank">LinkedIn</a>
+        <a href="https://github.com/sinanrahman" target="_blank">GitHub</a>
+        <a href="mailto:sinankrahman@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/TextPlugin.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
