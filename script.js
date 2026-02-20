@@ -127,7 +127,7 @@ navLinks.querySelectorAll('.nav-link').forEach(link => {
 // ===========================
 //  HERO ENTRANCE ANIMATIONS
 // ===========================
-const heroTL = gsap.timeline({ delay: 0.2 });
+const heroTL = gsap.timeline({ paused: true, delay: 0.2 });
 
 heroTL
   .from('#heroBadge', { y: 30, opacity: 0, duration: 0.6, ease: 'back.out(1.5)' })
@@ -381,3 +381,49 @@ gsap.from('.soft-skill-item', {
   scrollTrigger: { trigger: '#skillSoft', start: 'top 85%', once: true },
   x: -10, stagger: 0.08, duration: 0.45, ease: 'back.out(1.5)'
 });
+
+// ===========================
+//  LOADING SCREEN
+// ===========================
+window.addEventListener('load', () => {
+  const loaderText = document.querySelector('.loader-text');
+  const loaderProgress = document.querySelector('.loader-progress');
+
+  // Wait for initial fade-in animations (approx 0.8s in CSS) to complete start
+  setTimeout(() => {
+    let progress = 0;
+    const interval = setInterval(() => {
+      progress += Math.floor(Math.random() * 2) + 1; // Random increment for organic feel
+      if (progress > 100) progress = 100;
+
+      if (loaderText) loaderText.textContent = `${progress}%`;
+      if (loaderProgress) loaderProgress.style.width = `${progress}%`;
+
+      if (progress === 100) {
+        clearInterval(interval);
+        setTimeout(() => {
+          document.body.classList.add('loaded');
+          if (typeof heroTL !== 'undefined') {
+            heroTL.restart();
+          }
+        }, 300); // Short pause at 100%
+      }
+    }, 20); // Fast updates
+  }, 1000); // Start counter after base elements fade in
+});
+
+// ===========================
+//  PROFILE IMAGE INTERACTION
+// ===========================
+const profileImage = document.getElementById('profileImage');
+if (profileImage) {
+  const overlay = profileImage.querySelector('.photo-overlay');
+  profileImage.addEventListener('click', () => {
+    profileImage.classList.add('revealed');
+    // small scale animation on click
+    gsap.fromTo(profileImage.querySelector('img'),
+      { scale: 0.95 },
+      { scale: 1, duration: 0.4, ease: "back.out(1.7)" }
+    );
+  });
+}

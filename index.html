@@ -17,6 +17,21 @@
 
 <body>
 
+  <!-- LOADING SCREEN -->
+  <div id="loader-wrapper">
+    <div class="loader-content">
+      <div class="loader-logo">
+        <span class="bracket">&lt;</span>
+        <span class="text">Sinan</span>
+        <span class="bracket">/&gt;</span>
+      </div>
+      <div class="loader-text">0%</div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+    </div>
+  </div>
+
   <!-- CUSTOM CURSOR -->
   <div class="cursor" id="cursor"></div>
   <div class="cursor-follower" id="cursorFollower"></div>
@@ -146,7 +161,11 @@
           <div class="avatar-container">
             <div class="avatar-glow"></div>
             <div class="avatar-ring"></div>
-            <div class="avatar-photo">
+            <div class="avatar-photo" id="profileImage">
+              <div class="photo-overlay">
+                <span class="touch-text">Touch Me</span>
+                <span class="touch-icon">👆</span>
+              </div>
               <img src="./image/profile.jpeg" alt="Sinan Rahman K" />
             </div>
             <div class="tech-orbit">
@@ -535,7 +554,7 @@
             </div>
           </div>
           <div class="project-tech">
-            <span>React.js</span>
+            <span>vue.js</span>
             <span>Node.js</span>
             <span>Express.js</span>
             <span>MongoDB</span>
