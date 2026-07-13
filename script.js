@@ -26,7 +26,7 @@ document.addEventListener('mousemove', e => {
 // ===========================
 //  HERO CANVAS PARTICLE BACKGROUND
 // ===========================
-const canvas = document.getElementById('heroCanvas');
+const canvas = document.getElementById('bgCanvas');
 const ctx = canvas.getContext('2d');
 let particles = [];
 let W, H;
@@ -251,7 +251,7 @@ gsap.from('.contact-form', {
 // ===========================
 //  PARALLAX EFFECTS
 // ===========================
-// gsap.to('#heroCanvas', {
+// gsap.to('#bgCanvas', {
 //   scrollTrigger: {
 //     trigger: '.hero',
 //     start: 'top top',

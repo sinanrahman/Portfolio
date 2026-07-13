@@ -234,7 +234,7 @@ body:has(button:hover) .cursor-follower {
   gap: 3rem;
 }
 
-#heroCanvas {
+#bgCanvas {
   position: fixed;
   inset: 0;
   width: 100vw;
