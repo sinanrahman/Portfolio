@@ -235,12 +235,12 @@ body:has(button:hover) .cursor-follower {
 }
 
 #heroCanvas {
-  position: absolute;
+  position: fixed;
   inset: 0;
-  width: 100%;
-  height: 100%;
+  width: 100vw;
+  height: 100vh;
   pointer-events: none;
-  z-index: 0;
+  z-index: -1;
 }
 
 .hero::before {
@@ -677,7 +677,7 @@ body:has(button:hover) .cursor-follower {
    ABOUT SECTION
 =========================== */
 .about-section {
-  background: var(--bg-secondary);
+  /* background: var(--bg-secondary); removed for global canvas */
 }
 
 .about-section::before {
@@ -825,7 +825,7 @@ body:has(button:hover) .cursor-follower {
 
 .about-contacts {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 0.75rem;
   margin-top: 1.5rem;
 }
@@ -1015,7 +1015,7 @@ body:has(button:hover) .cursor-follower {
    EXPERIENCE / TIMELINE
 =========================== */
 .experience-section {
-  background: var(--bg-secondary);
+  /* background: var(--bg-secondary); removed for global canvas */
 }
 
 .experience-section::before {
@@ -1182,6 +1182,7 @@ body:has(button:hover) .cursor-follower {
   grid-template-columns: 1fr 1fr;
   grid-template-rows: auto;
   gap: 1.5rem;
+  align-items: stretch;
 }
 
 .project-card {
@@ -1192,6 +1193,8 @@ body:has(button:hover) .cursor-follower {
   position: relative;
   overflow: hidden;
   transition: border-color 0.35s, transform 0.35s, box-shadow 0.35s;
+  display: flex;
+  flex-direction: column;
 }
 
 .project-card:hover {
@@ -1256,9 +1259,11 @@ body:has(button:hover) .cursor-follower {
 /* Real project logos */
 .project-logo-img {
   height: 48px;
+  width: 130px;
   max-width: 170px;
   display: flex;
   align-items: center;
+  justify-content: center;
   background: rgba(255, 255, 255, 0.93);
   border-radius: 10px;
   padding: 6px 14px;
@@ -1369,6 +1374,7 @@ body:has(button:hover) .cursor-follower {
   display: flex;
   flex-wrap: wrap;
   gap: 0.5rem;
+  margin-top: auto;
 }
 
 .project-tech span {
@@ -1386,7 +1392,7 @@ body:has(button:hover) .cursor-follower {
    CERTIFICATIONS
 =========================== */
 .cert-section {
-  background: var(--bg-secondary);
+  /* background: var(--bg-secondary); removed for global canvas */
 }
 
 .cert-card-wrapper {
@@ -1637,7 +1643,7 @@ body:has(button:hover) .cursor-follower {
 =========================== */
 .footer {
   border-top: 1px solid var(--border);
-  background: var(--bg-secondary);
+  /* background: var(--bg-secondary); removed for global canvas */
   padding: 2.5rem 0;
 }
 

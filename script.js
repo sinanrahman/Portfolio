@@ -251,15 +251,15 @@ gsap.from('.contact-form', {
 // ===========================
 //  PARALLAX EFFECTS
 // ===========================
-gsap.to('#heroCanvas', {
-  scrollTrigger: {
-    trigger: '.hero',
-    start: 'top top',
-    end: 'bottom top',
-    scrub: true
-  },
-  y: -100, ease: 'none'
-});
+// gsap.to('#heroCanvas', {
+//   scrollTrigger: {
+//     trigger: '.hero',
+//     start: 'top top',
+//     end: 'bottom top',
+//     scrub: true
+//   },
+//   y: -100, ease: 'none'
+// });
 
 // ===========================
 //  HOVER GLOW ON PROJECT CARDS

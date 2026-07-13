@@ -36,6 +36,9 @@
   <div class="cursor" id="cursor"></div>
   <div class="cursor-follower" id="cursorFollower"></div>
 
+  <!-- GLOBAL CANVAS BACKGROUND -->
+  <canvas id="heroCanvas"></canvas>
+
   <!-- NAVBAR -->
   <nav class="navbar" id="navbar">
     <div class="nav-logo">
@@ -59,7 +62,6 @@
 
   <!-- HERO SECTION -->
   <section class="hero" id="hero">
-    <canvas id="heroCanvas"></canvas>
     <div class="hero-content">
       <div class="hero-badge" id="heroBadge">
         <span class="badge-dot"></span>
@@ -398,7 +400,6 @@
         <div class="timeline-item" id="expItem1">
           <div class="timeline-connector">
             <div class="timeline-dot"></div>
-            <div class="timeline-line"></div>
           </div>
           <div class="timeline-card">
             <div class="timeline-card-header">
@@ -433,30 +434,6 @@
             </div>
           </div>
         </div>
-
-        <div class="timeline-item" id="expItem2">
-          <div class="timeline-connector">
-            <div class="timeline-dot"></div>
-          </div>
-          <div class="timeline-card">
-            <div class="timeline-card-header">
-              <div class="timeline-info">
-                <h3 class="job-title">Full Stack Developer – Client Project</h3>
-                <span class="company-name">TUTORA – Educational ERP Platform</span>
-              </div>
-              <span class="job-date">Client Work</span>
-            </div>
-            <p class="job-desc">Developed a comprehensive Educational ERP Platform handling student management, course
-              scheduling, and institutional workflows.</p>
-            <div class="job-tags">
-              <span class="job-tag">React.js</span>
-              <span class="job-tag">Node.js</span>
-              <span class="job-tag">Express.js</span>
-              <span class="job-tag">MongoDB</span>
-              <span class="job-tag">Puppeteer</span>
-            </div>
-          </div>
-        </div>
       </div>
     </div>
   </section>
@@ -466,7 +443,122 @@
     <div class="container">
       <div class="section-header">
         <span class="section-tag">Projects</span>
-        <h2 class="section-title">What I've Built</h2>
+        <h2 class="section-title">Client Work</h2>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Eatsee -->
+        <div class="project-card featured" id="proj5">
+          <div class="project-card-glow"></div>
+          <div class="project-header">
+            <div class="project-logo-img">
+              <img src="./image/Eatsee.png" alt="">
+            </div>
+            <div class="project-links">
+              <a href="https://eatseefoods.com/" target="_blank" class="proj-link" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <a href="https://github.com/sinanrahman/eatsee-frontend" target="_blank" class="proj-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <span class="project-tag-featured">Featured</span>
+          <h3 class="project-title">EATSEE</h3>
+          <p class="project-subtitle">Food Production Showcase</p>
+          <p class="project-desc">Architected and deployed a complete web solution utilizing React.js on the frontend and a Node.js/Express.js REST API backend for handling gallery updates and customer reviews.</p>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">📖</span>
+              <span>Storytelling UI</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🚀</span>
+              <span>GSAP ScrollTrigger</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>React.js</span>
+            <span>Tailwind CSS</span>
+            <span>Framer Motion</span>
+            <span>Node.js</span>
+          </div>
+        </div>
+
+        <!-- Debt Tracker -->
+        <div class="project-card" id="proj-debt-tracker">
+          <div class="project-card-glow"></div>
+          <div class="project-header">
+            <div class="project-logo-img">
+              <span style="font-size: 1.5rem; font-weight: 800; color: #fff;">DT</span>
+            </div>
+          </div>
+          <h3 class="project-title">Debt Tracker</h3>
+          <p class="project-subtitle">Retail Shop Debt Management System</p>
+          <p class="project-desc">Led end-to-end development replacing manual bookkeeping with a digital workflow; designed architecture for daily credit sales and customer tracking. Automated WhatsApp debt statement delivery via Meta API, generated PDF account statements using Puppeteer, and handled complete production deployment.</p>
+          <div class="project-tech">
+            <span>Node.js</span>
+            <span>Express.js</span>
+            <span>EJS</span>
+            <span>MongoDB</span>
+            <span>Puppeteer</span>
+            <span>Meta API</span>
+          </div>
+        </div>
+
+        <!-- Noor Al Amal -->
+        <div class="project-card" id="proj4">
+          <div class="project-card-glow"></div>
+          <div class="project-header">
+            <div class="project-logo-img">
+              <img src="./image/Noor-al-amal.png" alt="">
+            </div>
+            <div class="project-links">
+              <a href="https://sinanrahman.github.io/Noor-Al-Amal/" target="_blank" class="proj-link" title="Live Demo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6" />
+                  <polyline points="15 3 21 3 21 9" />
+                  <line x1="10" y1="14" x2="21" y2="3" />
+                </svg>
+              </a>
+              <a href="https://github.com/sinanrahman/Noor-Al-Amal" target="_blank" class="proj-link" title="GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22" />
+                </svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">NOOR AL AMAL</h3>
+          <p class="project-subtitle">Automotive Corporate Website</p>
+          <p class="project-desc">Developed a high-end, responsive corporate website for a GCC automotive group, focusing on institutional polish, a cinematic user experience, and modern aesthetics like glassmorphism and custom cursors.</p>
+          <div class="project-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">🌐</span>
+              <span>Interactive 3D Elements</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">✨</span>
+              <span>Cinematic UX</span>
+            </div>
+          </div>
+          <div class="project-tech">
+            <span>Node.js</span>
+            <span>GSAP</span>
+            <span>Three.js</span>
+            <span>Lenis</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="section-header" style="margin-top: 8rem;">
+        <h2 class="section-title">Personal Projects</h2>
       </div>
       <div class="projects-grid">
 
@@ -640,11 +732,11 @@
           </div>
           <div class="cert-info">
             <h3 class="cert-title">Full Stack Web Development</h3>
-            <span class="cert-issuer">DataTribe</span>
+            <span class="cert-issuer">Tsx labs</span>
             <span class="cert-date">December 2025</span>
             <p class="cert-desc">Completed 6-month intensive full stack web development program covering modern
               JavaScript frameworks, backend development, and database management.</p>
-            <a href="https://storage.googleapis.com/datatribe/certificate/1769619700092" class="cert-verify-btn"
+            <a href="https://storage.googleapis.com/datatribe/certificate/1777629391603" class="cert-verify-btn"
               id="certVerifyBtn">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path
